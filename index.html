@@ -5,10 +5,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>CV - Nguyễn Vũ Tùng | Project Manager / Technical Lead / Mobile Lead</title>
+
     <style>
         :root {
             --bg: #0b1220;
-            --card: #0f1b33;
             --card2: #0c172e;
             --text: #e9eefc;
             --muted: #b8c3e6;
@@ -20,13 +20,14 @@
         }
 
         * {
-            box-sizing: border-box
+            box-sizing: border-box;
         }
 
         body {
             margin: 0;
             font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
-            background: radial-gradient(1200px 500px at 20% 0%, rgba(96, 165, 250, .20), transparent 60%),
+            background:
+                radial-gradient(1200px 500px at 20% 0%, rgba(96, 165, 250, .20), transparent 60%),
                 radial-gradient(900px 500px at 90% 10%, rgba(94, 234, 212, .16), transparent 55%),
                 var(--bg);
             color: var(--text);
@@ -35,11 +36,11 @@
 
         a {
             color: var(--accent);
-            text-decoration: none
+            text-decoration: none;
         }
 
         a:hover {
-            text-decoration: underline
+            text-decoration: underline;
         }
 
         .wrap {
@@ -53,18 +54,40 @@
             border-radius: 22px;
             overflow: hidden;
             box-shadow: var(--shadow);
-            background: linear-gradient(180deg, rgba(255, 255, 255, .03), transparent 30%),
+            background:
+                linear-gradient(180deg, rgba(255, 255, 255, .03), transparent 30%),
                 linear-gradient(135deg, rgba(96, 165, 250, .06), rgba(94, 234, 212, .04)),
                 var(--card2);
         }
 
         header {
-            padding: 26px 26px 18px 26px;
+            padding: 26px 26px 18px;
             display: grid;
             grid-template-columns: 1.3fr .9fr;
             gap: 18px;
             border-bottom: 1px solid var(--line);
             background: linear-gradient(135deg, rgba(96, 165, 250, .10), rgba(94, 234, 212, .08));
+        }
+
+        .name {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            min-width: 0;
+        }
+
+        .hero {
+            display: flex;
+            gap: 14px;
+            align-items: flex-start;
+            width: 100%;
+        }
+
+        .heroInfo {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            min-width: 0;
         }
 
         .name h1 {
@@ -74,6 +97,11 @@
             line-height: 1.1;
         }
 
+        .dob {
+            color: #999;
+            font-weight: 600;
+        }
+
         .role {
             display: flex;
             flex-wrap: wrap;
@@ -81,10 +109,14 @@
             align-items: center;
             color: var(--muted);
             font-weight: 600;
+            margin-top: 8px;
         }
 
         .summary {
-            margin-top: 10px;
+            display: block;
+            width: 100%;
+            clear: both;
+            margin: 10px 0 0;
             color: var(--text);
             opacity: .95;
             max-width: 68ch;
@@ -95,6 +127,7 @@
             gap: 10px;
             align-content: start;
             justify-items: start;
+            min-width: 0;
         }
 
         .contact .item {
@@ -118,7 +151,7 @@
             display: grid;
             grid-template-columns: 1fr .9fr;
             gap: 18px;
-            padding: 22px 26px 26px 26px;
+            padding: 22px 26px 26px;
         }
 
         .card {
@@ -129,7 +162,7 @@
         }
 
         h2 {
-            margin: 0 0 12px 0;
+            margin: 0 0 12px;
             font-size: 14px;
             text-transform: uppercase;
             letter-spacing: 1.2px;
@@ -172,7 +205,7 @@
         }
 
         .list li {
-            margin: 6px 0
+            margin: 6px 0;
         }
 
         .xp,
@@ -227,7 +260,7 @@
         }
 
         .footer {
-            padding: 12px 26px 18px 26px;
+            padding: 12px 26px 18px;
             border-top: 1px solid var(--line);
             color: var(--muted);
             font-size: 12px;
@@ -235,12 +268,6 @@
             justify-content: space-between;
             gap: 12px;
             flex-wrap: wrap;
-        }
-
-        .hero {
-            display: flex;
-            gap: 14px;
-            align-items: flex-start;
         }
 
         .avatarBox {
@@ -266,6 +293,10 @@
             .content,
             .grid2 {
                 grid-template-columns: 1fr;
+            }
+
+            .name h1 {
+                font-size: 28px;
             }
 
             .avatarBox {
@@ -310,7 +341,7 @@
             }
 
             a {
-                color: #0f766e
+                color: #0f766e;
             }
 
             .chip {
@@ -326,11 +357,11 @@
             }
 
             :root {
-                --muted: #444
+                --muted: #444;
             }
 
             .avatarBox {
-                box-shadow: none
+                box-shadow: none;
             }
         }
     </style>
@@ -346,10 +377,10 @@
                             <img src="avatar.jpg" alt="Avatar" onerror="this.onerror=null;this.src='avatar.png';" />
                         </div>
 
-                        <div>
+                        <div class="heroInfo">
                             <h1>NGUYỄN VŨ TÙNG</h1>
-                            <div style="color:#999999;">(01/11/1989)</div>
-                            <br />
+                            <div class="dob">(01/11/1989)</div>
+
                             <div class="role">
                                 <span class="badge">Project Manager</span>
                                 <span class="badge">Technical Lead</span>
@@ -620,10 +651,8 @@
                             <div class="p">
                                 <div class="pname">X-BEST – Hệ sinh thái đánh giá năng lực & đào tạo nhân sự</div>
                                 <div class="ptech">CTO / Project Manager / Technical Lead • Team size: 15</div>
-                                <p>
-                                    Nền tảng EdTech giúp doanh nghiệp đánh giá năng lực nhân sự, xây dựng lộ trình phát
-                                    triển và triển khai đào tạo.
-                                </p>
+                                <p>Nền tảng EdTech giúp doanh nghiệp đánh giá năng lực nhân sự, xây dựng lộ trình phát
+                                    triển và triển khai đào tạo.</p>
                                 <ul class="list">
                                     <li>Quản lý roadmap, backlog, kế hoạch phát triển và tiến độ release.</li>
                                     <li>Điều phối Mobile, Backend, Web, QA và phối hợp với stakeholder.</li>
@@ -636,10 +665,8 @@
                             <div class="p">
                                 <div class="pname">Công Dân Số – Nền tảng chuyển đổi số cấp tỉnh</div>
                                 <div class="ptech">Project Manager / Technical Manager • Team size: 20</div>
-                                <p>
-                                    Hệ sinh thái số tích hợp nhiều dịch vụ phục vụ người dân, doanh nghiệp và cơ quan
-                                    quản lý.
-                                </p>
+                                <p>Hệ sinh thái số tích hợp nhiều dịch vụ phục vụ người dân, doanh nghiệp và cơ quan
+                                    quản lý.</p>
                                 <ul class="list">
                                     <li>Phân tích yêu cầu nghiệp vụ phức tạp từ khách hàng khối nhà nước.</li>
                                     <li>Lập kế hoạch triển khai, điều phối nhiều nhóm kỹ thuật và hỗ trợ nghiệm thu.
@@ -652,10 +679,8 @@
                             <div class="p">
                                 <div class="pname">VND Credit – P2P Lending & eKYC</div>
                                 <div class="ptech">Technical Lead / Mobile Lead • Team size: 25</div>
-                                <p>
-                                    Hệ thống tài chính hỗ trợ quy trình vay, thẩm định, eKYC, đánh giá tín dụng và quản
-                                    lý khoản vay.
-                                </p>
+                                <p>Hệ thống tài chính hỗ trợ quy trình vay, thẩm định, eKYC, đánh giá tín dụng và quản
+                                    lý khoản vay.</p>
                                 <ul class="list">
                                     <li>Tham gia quản lý và điều phối các nhóm Mobile, Backend, Web.</li>
                                     <li>Thiết kế SDK eKYC cho mobile và tích hợp vào quy trình xác thực người dùng.</li>
@@ -668,10 +693,8 @@
                             <div class="p">
                                 <div class="pname">HitVN – Nền tảng đọc báo thông minh ứng dụng AI</div>
                                 <div class="ptech">Project Manager / Mobile Developer</div>
-                                <p>
-                                    Ứng dụng tổng hợp tin tức, cá nhân hóa nội dung và xử lý dữ liệu lớn từ nhiều nguồn
-                                    báo.
-                                </p>
+                                <p>Ứng dụng tổng hợp tin tức, cá nhân hóa nội dung và xử lý dữ liệu lớn từ nhiều nguồn
+                                    báo.</p>
                                 <ul class="list">
                                     <li>Quản lý tiến độ phát triển giữa Mobile, Backend và Web.</li>
                                     <li>Tham gia thiết kế kiến trúc microservices và hệ thống crawler dữ liệu.</li>
@@ -682,10 +705,8 @@
                             <div class="p">
                                 <div class="pname">Hệ thống đọc & mua bán sách điện tử</div>
                                 <div class="ptech">Flutter Developer / Technical Owner</div>
-                                <p>
-                                    Nền tảng phân phối nội dung số cho nhiều nhà xuất bản, hỗ trợ đọc sách, mua nội dung
-                                    và quản lý thư viện.
-                                </p>
+                                <p>Nền tảng phân phối nội dung số cho nhiều nhà xuất bản, hỗ trợ đọc sách, mua nội dung
+                                    và quản lý thư viện.</p>
                                 <ul class="list">
                                     <li>Phát triển ứng dụng Flutter đa nền tảng cho iOS và Android.</li>
                                     <li>Xây dựng các tính năng đọc sách, thanh toán, đồng bộ dữ liệu và quản lý bản
@@ -705,10 +726,8 @@
                             <div class="p">
                                 <div class="pname">Mobile Game Studio – Puzzle & Casual Games</div>
                                 <div class="ptech">Founder / Product Lead / Technical Support</div>
-                                <p>
-                                    Tham gia định hướng sản phẩm, thiết kế gameplay, quản lý sản xuất và hỗ trợ kỹ thuật
-                                    cho các game mobile.
-                                </p>
+                                <p>Tham gia định hướng sản phẩm, thiết kế gameplay, quản lý sản xuất và hỗ trợ kỹ thuật
+                                    cho các game mobile.</p>
                                 <ul class="list">
                                     <li>Xây dựng ý tưởng, gameplay loop, level direction và kế hoạch sản xuất.</li>
                                     <li>Theo dõi chỉ số sản phẩm, feedback người chơi và tối ưu trải nghiệm game.</li>
@@ -716,36 +735,18 @@
                                 </ul>
                                 <div class="plinks">
                                     <a href="https://play.google.com/store/apps/details?id=com.puzzle.pencilloopsort"
-                                        target="_blank">
-                                        Pencil Loop Sort
-                                    </a>
-
+                                        target="_blank">Pencil Loop Sort</a>
                                     <a href="https://play.google.com/store/apps/details?id=com.g3.colorconveyor"
-                                        target="_blank">
-                                        Color Conveyor
-                                    </a>
-
+                                        target="_blank">Color Conveyor</a>
                                     <a href="https://play.google.com/store/apps/details?id=vn.getjsc.mirrorblocks"
-                                        target="_blank">
-                                        Mirror Blocks
-                                    </a>
-
+                                        target="_blank">Mirror Blocks</a>
                                     <a href="https://play.google.com/store/apps/details?id=vn.getjsc.match4"
-                                        target="_blank">
-                                        Match 4 Saga
-                                    </a>
-
+                                        target="_blank">Match 4 Saga</a>
                                     <a href="https://play.google.com/store/apps/details?id=vn.getjsc.ballhunter"
-                                        target="_blank">
-                                        Ball Hunter
-                                    </a>
-
+                                        target="_blank">Ball Hunter</a>
                                     <a href="https://play.google.com/store/apps/details?id=com.g3.colortray"
-                                        target="_blank">
-                                        Color Tray Puzzle
-                                    </a>
+                                        target="_blank">Color Tray Puzzle</a>
                                 </div>
-
                             </div>
                         </div>
                     </div>
@@ -753,16 +754,10 @@
                     <div class="card">
                         <h2>Định hướng nghề nghiệp</h2>
                         <ul class="list">
-                            <li>
-                                Phát triển theo hướng <b>Project Manager / Technical Lead</b> cho các sản phẩm công nghệ
-                                có yếu tố mobile,
-                                platform, AI hoặc game.
-                            </li>
-                            <li>
-                                Mong muốn đảm nhiệm vai trò kết nối giữa business, product và engineering để đưa sản
-                                phẩm ra thị trường
-                                nhanh, đúng mục tiêu và có chất lượng kỹ thuật tốt.
-                            </li>
+                            <li>Phát triển theo hướng <b>Project Manager / Technical Lead</b> cho các sản phẩm công nghệ
+                                có yếu tố mobile, platform, AI hoặc game.</li>
+                            <li>Mong muốn đảm nhiệm vai trò kết nối giữa business, product và engineering để đưa sản
+                                phẩm ra thị trường nhanh, đúng mục tiêu và có chất lượng kỹ thuật tốt.</li>
                         </ul>
                     </div>
                 </div>
