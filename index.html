@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CV - Nguyễn Vũ Tùng | Project Manager / Technical Lead / Mobile Lead</title>
+    <style>
+        :root {
+            --bg: #0b1220;
+            --card: #0f1b33;
+            --card2: #0c172e;
+            --text: #e9eefc;
+            --muted: #b8c3e6;
+            --line: rgba(255, 255, 255, .10);
+            --chip: rgba(255, 255, 255, .08);
+            --accent: #5eead4;
+            --accent2: #60a5fa;
+            --shadow: 0 18px 60px rgba(0, 0, 0, .45);
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+            background: radial-gradient(1200px 500px at 20% 0%, rgba(96, 165, 250, .20), transparent 60%),
+                radial-gradient(900px 500px at 90% 10%, rgba(94, 234, 212, .16), transparent 55%),
+                var(--bg);
+            color: var(--text);
+            line-height: 1.55;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none
+        }
+
+        a:hover {
+            text-decoration: underline
+        }
+
+        .wrap {
+            max-width: 1100px;
+            margin: 32px auto;
+            padding: 0 18px;
+        }
+
+        .sheet {
+            border: 1px solid var(--line);
+            border-radius: 22px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            background: linear-gradient(180deg, rgba(255, 255, 255, .03), transparent 30%),
+                linear-gradient(135deg, rgba(96, 165, 250, .06), rgba(94, 234, 212, .04)),
+                var(--card2);
+        }
+
+        header {
+            padding: 26px 26px 18px 26px;
+            display: grid;
+            grid-template-columns: 1.3fr .9fr;
+            gap: 18px;
+            border-bottom: 1px solid var(--line);
+            background: linear-gradient(135deg, rgba(96, 165, 250, .10), rgba(94, 234, 212, .08));
+        }
+
+        .name h1 {
+            margin: 0;
+            font-size: 34px;
+            letter-spacing: .2px;
+            line-height: 1.1;
+        }
+
+        .role {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+            color: var(--muted);
+            font-weight: 600;
+        }
+
+        .summary {
+            margin-top: 10px;
+            color: var(--text);
+            opacity: .95;
+            max-width: 68ch;
+        }
+
+        .contact {
+            display: grid;
+            gap: 10px;
+            align-content: start;
+            justify-items: start;
+        }
+
+        .contact .item {
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+            padding: 10px 12px;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            background: rgba(0, 0, 0, .12);
+            width: 100%;
+        }
+
+        .contact .k {
+            min-width: 86px;
+            color: var(--muted);
+            font-weight: 700;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 1fr .9fr;
+            gap: 18px;
+            padding: 22px 26px 26px 26px;
+        }
+
+        .card {
+            border: 1px solid var(--line);
+            border-radius: 18px;
+            background: rgba(0, 0, 0, .12);
+            padding: 16px;
+        }
+
+        h2 {
+            margin: 0 0 12px 0;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: var(--muted);
+        }
+
+        .chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .chip,
+        .badge {
+            padding: 7px 10px;
+            border-radius: 999px;
+            border: 1px solid var(--line);
+            background: var(--chip);
+            font-weight: 650;
+            font-size: 12.5px;
+            color: var(--text);
+            white-space: nowrap;
+        }
+
+        .badge {
+            background: rgba(96, 165, 250, .10);
+            font-weight: 750;
+        }
+
+        .grid2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .list {
+            margin: 0;
+            padding-left: 18px;
+            color: var(--text);
+        }
+
+        .list li {
+            margin: 6px 0
+        }
+
+        .xp,
+        .project,
+        .leftCol,
+        .rightCol {
+            display: grid;
+            gap: 18px;
+            align-content: start;
+        }
+
+        .job,
+        .p {
+            padding: 14px;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            background: rgba(255, 255, 255, .02);
+        }
+
+        .job .top {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: baseline;
+            justify-content: space-between;
+            margin-bottom: 8px;
+        }
+
+        .title,
+        .pname {
+            font-weight: 800;
+            font-size: 15px;
+        }
+
+        .meta,
+        .ptech {
+            color: var(--muted);
+            font-weight: 650;
+            font-size: 13px;
+        }
+
+        .org {
+            color: var(--accent2);
+            font-weight: 750;
+        }
+
+        .plinks {
+            margin-top: 8px;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .footer {
+            padding: 12px 26px 18px 26px;
+            border-top: 1px solid var(--line);
+            color: var(--muted);
+            font-size: 12px;
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .hero {
+            display: flex;
+            gap: 14px;
+            align-items: flex-start;
+        }
+
+        .avatarBox {
+            width: 120px;
+            flex: 0 0 120px;
+            border-radius: 16px;
+            border: 1px solid var(--line);
+            background: rgba(0, 0, 0, .12);
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+        }
+
+        .avatarBox img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            display: block;
+        }
+
+        @media (max-width: 920px) {
+
+            header,
+            .content,
+            .grid2 {
+                grid-template-columns: 1fr;
+            }
+
+            .avatarBox {
+                width: 84px;
+                flex-basis: 84px;
+            }
+
+            .avatarBox img {
+                height: 118px;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+                color: #111;
+            }
+
+            .wrap {
+                margin: 0;
+                padding: 0;
+            }
+
+            .sheet {
+                box-shadow: none;
+                border-radius: 0;
+                border: none;
+                background: white;
+            }
+
+            header {
+                background: white;
+                border-bottom: 1px solid #ddd;
+            }
+
+            .card,
+            .job,
+            .p,
+            .contact .item {
+                background: white;
+                border: 1px solid #e5e7eb;
+            }
+
+            a {
+                color: #0f766e
+            }
+
+            .chip {
+                background: #f3f4f6;
+                border: 1px solid #e5e7eb;
+                color: #111;
+            }
+
+            .badge {
+                background: #eff6ff;
+                border: 1px solid #dbeafe;
+                color: #111;
+            }
+
+            :root {
+                --muted: #444
+            }
+
+            .avatarBox {
+                box-shadow: none
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <div class="sheet">
+            <header>
+                <div class="name">
+                    <div class="hero">
+                        <div class="avatarBox">
+                            <img src="avatar.jpg" alt="Avatar" onerror="this.onerror=null;this.src='avatar.png';" />
+                        </div>
+
+                        <div>
+                            <h1>NGUYỄN VŨ TÙNG</h1>
+                            <div style="color:#999999;">(01/11/1989)</div>
+                            <br />
+                            <div class="role">
+                                <span class="badge">Project Manager</span>
+                                <span class="badge">Technical Lead</span>
+                                <span class="badge">Mobile Lead</span>
+                                <span class="badge">Product-Oriented Engineer</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="summary">
+                        Project Manager / Technical Lead với hơn 10 năm kinh nghiệm trong phát triển sản phẩm số, đặc
+                        biệt ở mảng
+                        Mobile App, Fintech, EdTech, GovTech và Game Mobile. Có nền tảng kỹ thuật vững chắc trên iOS,
+                        Android,
+                        Flutter, backend và kiến trúc hệ thống, đồng thời có kinh nghiệm quản lý đội ngũ 15–25 người từ
+                        phân tích
+                        yêu cầu, lập kế hoạch, thiết kế giải pháp, điều phối phát triển, kiểm soát chất lượng đến phát
+                        hành sản phẩm.
+                        Mạnh về khả năng kết nối giữa business, product và engineering để đưa sản phẩm từ ý tưởng đến
+                        triển khai
+                        thực tế.
+                    </p>
+                </div>
+
+                <div class="contact">
+                    <div class="item">
+                        <div class="k">Địa chỉ</div>
+                        <div>Thanh Xuân, Hà Nội, Việt Nam</div>
+                    </div>
+                    <div class="item">
+                        <div class="k">Điện thoại</div>
+                        <div><a href="tel:+84356226909">+84 356 226 909</a></div>
+                    </div>
+                    <div class="item">
+                        <div class="k">Email</div>
+                        <div><a href="mailto:tungnv.hit@gmail.com">tungnv.hit@gmail.com</a></div>
+                    </div>
+                    <div class="item">
+                        <div class="k">Vị trí</div>
+                        <div>
+                            Project Manager / Technical Lead / Mobile Lead<br />
+                            Product Development • System Architecture • Team Management
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="content">
+                <div class="leftCol">
+                    <div class="card">
+                        <h2>Năng lực cốt lõi</h2>
+                        <div class="grid2">
+                            <ul class="list">
+                                <li><b>Project Management:</b> Lập kế hoạch, chia phase, quản lý scope, timeline, risk
+                                    và release.</li>
+                                <li><b>Product Ownership:</b> Phân tích yêu cầu, viết backlog, ưu tiên tính năng, làm
+                                    việc với stakeholder.</li>
+                                <li><b>Team Leadership:</b> Quản lý team 15–25 người, phân công, review, mentoring, phối
+                                    hợp cross-team.</li>
+                                <li><b>Delivery Management:</b> Theo dõi tiến độ, kiểm soát chất lượng, xử lý blocker,
+                                    đảm bảo đầu ra.</li>
+                            </ul>
+
+                            <ul class="list">
+                                <li><b>Technical Leadership:</b> Thiết kế kiến trúc mobile/backend, review solution và
+                                    code.</li>
+                                <li><b>Mobile Architecture:</b> Flutter, iOS, Android, Clean Architecture, MVVM, modular
+                                    design.</li>
+                                <li><b>System Design:</b> Microservices, RESTful API, database design, auth, caching,
+                                    scalability.</li>
+                                <li><b>Release & Operation:</b> CI/CD, App Store, Google Play, monitoring, performance
+                                    optimization.</li>
+                            </ul>
+                        </div>
+
+                        <div style="margin-top:12px" class="chips">
+                            <span class="chip">Project Planning</span>
+                            <span class="chip">Agile / Scrum</span>
+                            <span class="chip">Product Backlog</span>
+                            <span class="chip">Technical Solution</span>
+                            <span class="chip">System Architecture</span>
+                            <span class="chip">Mobile Lead</span>
+                            <span class="chip">Flutter</span>
+                            <span class="chip">iOS / Android</span>
+                            <span class="chip">Microservices</span>
+                            <span class="chip">CI/CD</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h2>Kinh nghiệm làm việc</h2>
+
+                        <div class="xp">
+                            <div class="job">
+                                <div class="top">
+                                    <div>
+                                        <div class="title">CTO / Project Manager / Technical Lead</div>
+                                        <div class="meta"><span class="org">Công ty CP Công nghệ Giáo dục Thiên Hà
+                                                Xanh</span> • 2024 – Nay</div>
+                                    </div>
+                                    <div class="meta">Team ~15</div>
+                                </div>
+                                <ul class="list">
+                                    <li>Quản lý định hướng sản phẩm, kế hoạch phát triển và đội ngũ kỹ thuật cho nền
+                                        tảng GetX.</li>
+                                    <li>Làm việc với stakeholder để chuyển yêu cầu kinh doanh thành backlog, roadmap và
+                                        kế hoạch triển khai.</li>
+                                    <li>Thiết kế giải pháp kỹ thuật cho hệ thống đánh giá năng lực, AI chatbot, xử lý
+                                        ảnh/video và tự động build CV.</li>
+                                    <li>Xây dựng quy trình phát triển sản phẩm: phân tích yêu cầu, sprint planning,
+                                        review, QA, release và cải tiến sau phát hành.</li>
+                                    <li>Dẫn dắt Game Studio phát triển game casual/puzzle mobile bằng Unity, tham gia
+                                        định hướng gameplay, sản xuất và vận hành sản phẩm.</li>
+                                </ul>
+                            </div>
+
+                            <div class="job">
+                                <div class="top">
+                                    <div>
+                                        <div class="title">CTO / Project Manager / Flutter Technical Lead</div>
+                                        <div class="meta"><span class="org">Công ty CP Công Nghệ Giáo Dục EDTEXCO</span>
+                                            • 2023 – 2024</div>
+                                    </div>
+                                    <div class="meta">Team ~15</div>
+                                </div>
+                                <ul class="list">
+                                    <li>Quản lý phát triển hệ sinh thái X-BEST từ giai đoạn phân tích yêu cầu, thiết kế
+                                        sản phẩm đến triển khai thực tế.</li>
+                                    <li>Điều phối team Mobile, Backend, Web và QA; kiểm soát tiến độ, chất lượng và phạm
+                                        vi công việc.</li>
+                                    <li>Thiết kế kiến trúc hệ thống microservices, chuẩn hóa API và định hướng kiến trúc
+                                        mobile Flutter.</li>
+                                    <li>Trực tiếp xử lý các vấn đề kỹ thuật phức tạp, review code và hỗ trợ nâng cao
+                                        năng lực đội ngũ.</li>
+                                    <li>Xây dựng quy trình CI/CD, release app và quy trình kiểm soát chất lượng sản
+                                        phẩm.</li>
+                                </ul>
+                            </div>
+
+                            <div class="job">
+                                <div class="top">
+                                    <div>
+                                        <div class="title">Trưởng phòng kỹ thuật / Project Manager</div>
+                                        <div class="meta"><span class="org">Công ty CP Thiết bị và Truyền Thông
+                                                NGS</span> • 2022 – 2023</div>
+                                    </div>
+                                    <div class="meta">Team ~20</div>
+                                </div>
+                                <ul class="list">
+                                    <li>Quản lý đội ngũ kỹ thuật triển khai hệ thống Công Dân Số phục vụ chuyển đổi số
+                                        cấp tỉnh.</li>
+                                    <li>Phân tích yêu cầu nghiệp vụ từ khối nhà nước, chuyển hóa thành giải pháp sản
+                                        phẩm và kế hoạch phát triển.</li>
+                                    <li>Điều phối các nhóm Mobile, Backend, Web; quản lý tiến độ, xử lý rủi ro và hỗ trợ
+                                        nghiệm thu.</li>
+                                    <li>Review kiến trúc, luồng dữ liệu, bảo mật và chất lượng kỹ thuật của hệ thống.
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="job">
+                                <div class="top">
+                                    <div>
+                                        <div class="title">Technical Leader / Mobile Lead</div>
+                                        <div class="meta"><span class="org">Tập đoàn G-Group</span> • 2017 – 2021</div>
+                                    </div>
+                                    <div class="meta">Fintech</div>
+                                </div>
+                                <ul class="list">
+                                    <li>Dẫn dắt team mobile phát triển các ứng dụng phục vụ hệ sinh thái tài chính Tima
+                                        và VND Credit.</li>
+                                    <li>Tham gia phân tích nghiệp vụ vay, thẩm định, thu hồi nợ, eKYC và thiết kế luồng
+                                        sản phẩm trên mobile.</li>
+                                    <li>Phối hợp với Backend, Web, QA và Business để đảm bảo sản phẩm đáp ứng nghiệp vụ
+                                        vận hành thực tế.</li>
+                                    <li>Review code, tối ưu hiệu năng, chuẩn hóa quy trình release và nâng cao chất
+                                        lượng sản phẩm mobile.</li>
+                                </ul>
+                            </div>
+
+                            <div class="job">
+                                <div class="top">
+                                    <div>
+                                        <div class="title">Mobile Developer / Mobile Team Lead</div>
+                                        <div class="meta"><span class="org">Công ty CP Giải Pháp Quản Lý Năng
+                                                Lượng</span> • 2013 – 2017</div>
+                                    </div>
+                                    <div class="meta">Android / iOS</div>
+                                </div>
+                                <ul class="list">
+                                    <li>Phát triển các ứng dụng mobile phục vụ ghi chỉ số điện, khảo sát cấp điện và
+                                        nghiệp vụ hiện trường.</li>
+                                    <li>Tham gia triển khai sản phẩm tại đơn vị vận hành, tiếp nhận phản hồi và cải tiến
+                                        tính năng.</li>
+                                    <li>Hỗ trợ phân công công việc, hướng dẫn thành viên mới và đảm bảo chất lượng sản
+                                        phẩm mobile.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rightCol">
+                    <div class="card">
+                        <h2>Kỹ năng quản lý</h2>
+                        <div class="chips">
+                            <span class="chip">Project Planning</span>
+                            <span class="chip">Roadmap</span>
+                            <span class="chip">Backlog Management</span>
+                            <span class="chip">Sprint Planning</span>
+                            <span class="chip">Risk Management</span>
+                            <span class="chip">Stakeholder Communication</span>
+                            <span class="chip">Requirement Analysis</span>
+                            <span class="chip">Team Coordination</span>
+                            <span class="chip">Delivery Management</span>
+                            <span class="chip">Product Release</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h2>Kỹ năng kỹ thuật</h2>
+                        <div class="chips">
+                            <span class="chip">Flutter / Dart</span>
+                            <span class="chip">iOS: Swift / Objective-C</span>
+                            <span class="chip">Android: Java / Kotlin</span>
+                            <span class="chip">Clean Architecture</span>
+                            <span class="chip">MVVM</span>
+                            <span class="chip">RESTful API</span>
+                            <span class="chip">WebSocket</span>
+                            <span class="chip">Firebase</span>
+                            <span class="chip">Microservices</span>
+                            <span class="chip">CI/CD</span>
+                            <span class="chip">Git / Jira</span>
+                            <span class="chip">System Design</span>
+                            <span class="chip">Unity</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h2>Công cụ</h2>
+                        <ul class="list">
+                            <li>Jira, Git, GitLab/GitHub, CI/CD pipelines</li>
+                            <li>Figma, Postman, Swagger</li>
+                            <li>Xcode, Android Studio, VSCode</li>
+                            <li>Dart DevTools, Firebase, App Store Connect, Google Play Console</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <h2>Học vấn</h2>
+                        <div class="p">
+                            <div class="pname">Viện Đại Học Mở Hà Nội</div>
+                            <div class="ptech">Cử nhân – Công nghệ Thông tin</div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h2>Ngoại ngữ</h2>
+                        <div class="chips">
+                            <span class="chip">English</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h2>Dự án tiêu biểu</h2>
+
+                        <div class="project">
+                            <div class="p">
+                                <div class="pname">X-BEST – Hệ sinh thái đánh giá năng lực & đào tạo nhân sự</div>
+                                <div class="ptech">CTO / Project Manager / Technical Lead • Team size: 15</div>
+                                <p>
+                                    Nền tảng EdTech giúp doanh nghiệp đánh giá năng lực nhân sự, xây dựng lộ trình phát
+                                    triển và triển khai đào tạo.
+                                </p>
+                                <ul class="list">
+                                    <li>Quản lý roadmap, backlog, kế hoạch phát triển và tiến độ release.</li>
+                                    <li>Điều phối Mobile, Backend, Web, QA và phối hợp với stakeholder.</li>
+                                    <li>Thiết kế kiến trúc microservices và định hướng kỹ thuật cho ứng dụng Flutter.
+                                    </li>
+                                    <li>Review solution, review code và kiểm soát chất lượng kỹ thuật toàn dự án.</li>
+                                </ul>
+                            </div>
+
+                            <div class="p">
+                                <div class="pname">Công Dân Số – Nền tảng chuyển đổi số cấp tỉnh</div>
+                                <div class="ptech">Project Manager / Technical Manager • Team size: 20</div>
+                                <p>
+                                    Hệ sinh thái số tích hợp nhiều dịch vụ phục vụ người dân, doanh nghiệp và cơ quan
+                                    quản lý.
+                                </p>
+                                <ul class="list">
+                                    <li>Phân tích yêu cầu nghiệp vụ phức tạp từ khách hàng khối nhà nước.</li>
+                                    <li>Lập kế hoạch triển khai, điều phối nhiều nhóm kỹ thuật và hỗ trợ nghiệm thu.
+                                    </li>
+                                    <li>Định hướng kiến trúc hệ thống, API, bảo mật và khả năng mở rộng.</li>
+                                    <li>Kiểm soát chất lượng sản phẩm trước khi bàn giao và triển khai thực tế.</li>
+                                </ul>
+                            </div>
+
+                            <div class="p">
+                                <div class="pname">VND Credit – P2P Lending & eKYC</div>
+                                <div class="ptech">Technical Lead / Mobile Lead • Team size: 25</div>
+                                <p>
+                                    Hệ thống tài chính hỗ trợ quy trình vay, thẩm định, eKYC, đánh giá tín dụng và quản
+                                    lý khoản vay.
+                                </p>
+                                <ul class="list">
+                                    <li>Tham gia quản lý và điều phối các nhóm Mobile, Backend, Web.</li>
+                                    <li>Thiết kế SDK eKYC cho mobile và tích hợp vào quy trình xác thực người dùng.</li>
+                                    <li>Phối hợp xử lý các luồng nghiệp vụ tài chính có độ phức tạp cao.</li>
+                                    <li>Review kiến trúc, tối ưu hiệu năng và chuẩn hóa chất lượng phát triển mobile.
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="p">
+                                <div class="pname">HitVN – Nền tảng đọc báo thông minh ứng dụng AI</div>
+                                <div class="ptech">Project Manager / Mobile Developer</div>
+                                <p>
+                                    Ứng dụng tổng hợp tin tức, cá nhân hóa nội dung và xử lý dữ liệu lớn từ nhiều nguồn
+                                    báo.
+                                </p>
+                                <ul class="list">
+                                    <li>Quản lý tiến độ phát triển giữa Mobile, Backend và Web.</li>
+                                    <li>Tham gia thiết kế kiến trúc microservices và hệ thống crawler dữ liệu.</li>
+                                    <li>Trực tiếp phát triển iOS và phối hợp tối ưu trải nghiệm người dùng.</li>
+                                </ul>
+                            </div>
+
+                            <div class="p">
+                                <div class="pname">Hệ thống đọc & mua bán sách điện tử</div>
+                                <div class="ptech">Flutter Developer / Technical Owner</div>
+                                <p>
+                                    Nền tảng phân phối nội dung số cho nhiều nhà xuất bản, hỗ trợ đọc sách, mua nội dung
+                                    và quản lý thư viện.
+                                </p>
+                                <ul class="list">
+                                    <li>Phát triển ứng dụng Flutter đa nền tảng cho iOS và Android.</li>
+                                    <li>Xây dựng các tính năng đọc sách, thanh toán, đồng bộ dữ liệu và quản lý bản
+                                        quyền.</li>
+                                    <li>Tối ưu hiệu năng hiển thị nội dung trên nhiều thiết bị.</li>
+                                </ul>
+                                <div class="plinks">
+                                    <a href="https://play.google.com/store/apps/details?id=vn.vhmt.nxbxd"
+                                        target="_blank">NXB Xây Dựng</a>
+                                    <a href="https://play.google.com/store/apps/details?id=vn.vhmt.nxbyhoc"
+                                        target="_blank">NXB Y Học</a>
+                                    <a href="https://play.google.com/store/apps/details?id=vn.vhmt.nxbtrithuc"
+                                        target="_blank">NXB Tri Thức</a>
+                                </div>
+                            </div>
+
+                            <div class="p">
+                                <div class="pname">Mobile Game Studio – Puzzle & Casual Games</div>
+                                <div class="ptech">Founder / Product Lead / Technical Support</div>
+                                <p>
+                                    Tham gia định hướng sản phẩm, thiết kế gameplay, quản lý sản xuất và hỗ trợ kỹ thuật
+                                    cho các game mobile.
+                                </p>
+                                <ul class="list">
+                                    <li>Xây dựng ý tưởng, gameplay loop, level direction và kế hoạch sản xuất.</li>
+                                    <li>Theo dõi chỉ số sản phẩm, feedback người chơi và tối ưu trải nghiệm game.</li>
+                                    <li>Hỗ trợ kỹ thuật Unity, logic gameplay, build/release và tích hợp SDK.</li>
+                                </ul>
+                                <div class="plinks">
+                                    <a href="https://play.google.com/store/apps/details?id=com.puzzle.pencilloopsort"
+                                        target="_blank">
+                                        Pencil Loop Sort
+                                    </a>
+
+                                    <a href="https://play.google.com/store/apps/details?id=com.g3.colorconveyor"
+                                        target="_blank">
+                                        Color Conveyor
+                                    </a>
+
+                                    <a href="https://play.google.com/store/apps/details?id=vn.getjsc.mirrorblocks"
+                                        target="_blank">
+                                        Mirror Blocks
+                                    </a>
+
+                                    <a href="https://play.google.com/store/apps/details?id=vn.getjsc.match4"
+                                        target="_blank">
+                                        Match 4 Saga
+                                    </a>
+
+                                    <a href="https://play.google.com/store/apps/details?id=vn.getjsc.ballhunter"
+                                        target="_blank">
+                                        Ball Hunter
+                                    </a>
+
+                                    <a href="https://play.google.com/store/apps/details?id=com.g3.colortray"
+                                        target="_blank">
+                                        Color Tray Puzzle
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h2>Định hướng nghề nghiệp</h2>
+                        <ul class="list">
+                            <li>
+                                Phát triển theo hướng <b>Project Manager / Technical Lead</b> cho các sản phẩm công nghệ
+                                có yếu tố mobile,
+                                platform, AI hoặc game.
+                            </li>
+                            <li>
+                                Mong muốn đảm nhiệm vai trò kết nối giữa business, product và engineering để đưa sản
+                                phẩm ra thị trường
+                                nhanh, đúng mục tiêu và có chất lượng kỹ thuật tốt.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer">
+                <div>© Nguyen Vu Tung</div>
+                <div>Last updated: <span id="d"></span></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            const d = new Date();
+            const pad = n => String(n).padStart(2, '0');
+            document.getElementById('d').textContent = `${pad(d.getDate())}/${pad(d.getMonth() + 1)}/${d.getFullYear()}`;
+        })();
+    </script>
+</body>
+
+</html>
